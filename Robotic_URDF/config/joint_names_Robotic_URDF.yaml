@@ -1,0 +1,1 @@
+controller_joint_names: ['', 'link2', 'link3', 'link4', 'link5', 'link6', 'driver_gear', 'driven_gear', 'linkfollower1', 'linkfollower2', ]

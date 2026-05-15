@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Robotic_URDF">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.000884042011461788 0.0227074694415587 2.68522483505811E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.120126872366986" />
+      <inertia
+        ixx="0.000162859007223856"
+        ixy="-4.94108087729578E-06"
+        ixz="5.67074518063801E-10"
+        iyy="0.000260325317952799"
+        iyz="2.81101318598581E-10"
+        izz="0.000172859696623732" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.698039215686274 0.698039215686274 0.698039215686274 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link2">
+    <inertial>
+      <origin
+        xyz="0.00137847335105441 0.0156184793547242 -0.00728640518090163"
+        rpy="0 0 0" />
+      <mass
+        value="0.0771455988127502" />
+      <inertia
+        ixx="5.28416792914068E-05"
+        ixy="-5.74251896076523E-06"
+        ixz="1.25534173018109E-06"
+        iyy="6.5100466737091E-05"
+        iyz="7.82255942307133E-06"
+        izz="6.27383799941314E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.698039215686274 0.698039215686274 0.698039215686274 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="link2"
+    type="revolute">
+    <origin
+      xyz="0 0 0.057"
+      rpy="1.5708 0 0.4023" />
+    <parent
+      link="base_link" />
+    <child
+      link="link2" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.5707"
+      upper="1.5707"
+      effort="10"
+      velocity="3" />
+  </joint>
+  <link
+    name="link3">
+    <inertial>
+      <origin
+        xyz="8.3394E-05 0.059654 -0.00071243"
+        rpy="0 0 0" />
+      <mass
+        value="0.088846" />
+      <inertia
+        ixx="0.0001353"
+        ixy="5.8422E-07"
+        ixz="-3.1874E-08"
+        iyy="1.3268E-05"
+        iyz="1.3412E-07"
+        izz="0.00014144" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="link3"
+    type="revolute">
+    <origin
+      xyz="0.011458 0.037477 0"
+      rpy="-3.1416 0 3.1274" />
+    <parent
+      link="link2" />
+    <child
+      link="link3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.5707"
+      upper="1.5707"
+      effort="10"
+      velocity="3" />
+  </joint>
+  <link
+    name="link4">
+    <inertial>
+      <origin
+        xyz="-0.0001172 -0.040872 0.015152"
+        rpy="0 0 0" />
+      <mass
+        value="0.084159" />
+      <inertia
+        ixx="9.3836E-05"
+        ixy="-5.177E-07"
+        ixz="-9.0376E-08"
+        iyy="1.9431E-05"
+        iyz="-8.4234E-07"
+        izz="0.000104" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="link4"
+    type="revolute">
+    <origin
+      xyz="0 0.12 0"
+      rpy="0 0 -1.585" />
+    <parent
+      link="link3" />
+    <child
+      link="link4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.5707"
+      upper="1.5707"
+      effort="10"
+      velocity="3" />
+  </joint>
+  <link
+    name="link5">
+    <inertial>
+      <origin
+        xyz="0.00502760760297138 0.0107157269068636 -0.00535441479385471"
+        rpy="0 0 0" />
+      <mass
+        value="0.0205470147246712" />
+      <inertia
+        ixx="4.87359314188566E-06"
+        ixy="9.22778160439176E-09"
+        ixz="-3.03731226300587E-09"
+        iyy="3.33825727206782E-06"
+        iyz="7.36592017985626E-07"
+        izz="6.17663535687355E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.698039215686274 0.698039215686274 0.698039215686274 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="link5"
+    type="revolute">
+    <origin
+      xyz="0.0055 -0.099906 0.0145"
+      rpy="0 0 3.1416" />
+    <parent
+      link="link4" />
+    <child
+      link="link5" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.5707"
+      upper="1.5707"
+      effort="10"
+      velocity="3" />
+  </joint>
+  <link
+    name="link6">
+    <inertial>
+      <origin
+        xyz="-0.0116105304145095 -0.0236134521067062 0.00616457125395659"
+        rpy="0 0 0" />
+      <mass
+        value="0.0215001123768774" />
+      <inertia
+        ixx="9.8804325981111E-06"
+        ixy="2.0597513615883E-06"
+        ixz="-5.17266601996524E-07"
+        iyy="3.58978413255167E-06"
+        iyz="1.92461514364465E-06"
+        izz="1.10546290585536E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.698039215686274 0.698039215686274 0.698039215686274 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="link6"
+    type="revolute">
+    <origin
+      xyz="0.005 0.022448 0"
+      rpy="0 -1.5708 0" />
+    <parent
+      link="link5" />
+    <child
+      link="link6" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.5707"
+      upper="1.5707"
+      effort="10"
+      velocity="3" />
+  </joint>
+  <link
+    name="driver_gear">
+    <inertial>
+      <origin
+        xyz="0.00568899451078594 0.000685064865240184 -0.00200000000011361"
+        rpy="0 0 0" />
+      <mass
+        value="0.00259243385468487" />
+      <inertia
+        ixx="9.23560775429619E-08"
+        ixy="9.84193522540525E-09"
+        ixz="3.88802115309502E-19"
+        iyy="3.50553215344338E-07"
+        iyz="-2.23073230674334E-21"
+        izz="4.35996135941474E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/driver_gear.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/driver_gear.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="driver_gear"
+    type="revolute">
+    <origin
+      xyz="0.0039101 -0.037783 0.0145"
+      rpy="3.1416 0 -0.75609" />
+    <parent
+      link="link6" />
+    <child
+      link="driver_gear" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.5707"
+      upper="1.5707"
+      effort="10"
+      velocity="3" />
+  </joint>
+  <link
+    name="hand1">
+    <inertial>
+      <origin
+        xyz="-0.0259511214509818 0.0039510652172234 0.00249999999984082"
+        rpy="0 0 0" />
+      <mass
+        value="0.00304957364089639" />
+      <inertia
+        ixx="7.64979191064539E-08"
+        ixy="1.79084335341616E-07"
+        ixz="-6.17106979132678E-19"
+        iyy="8.51913197580593E-07"
+        iyz="1.57612712989204E-19"
+        izz="9.15704559849978E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/hand1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/hand1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hand1"
+    type="fixed">
+    <origin
+      xyz="0.0305 0 0"
+      rpy="0 0 -1.9513" />
+    <parent
+      link="driver_gear" />
+    <child
+      link="hand1" />
+    <axis
+      xyz="0 0 0" />
+    <mimic
+      joint="driver_gear"
+      multiplier="1"
+      offset="0" />
+  </joint>
+  <link
+    name="driven_gear">
+    <inertial>
+      <origin
+        xyz="0.00559728875580826 0.000674021720008966 0.0020000000000869"
+        rpy="0 0 0" />
+      <mass
+        value="0.00263490818736141" />
+      <inertia
+        ixx="9.24502678557294E-08"
+        ixy="9.67906714819997E-09"
+        ixz="4.50599835563261E-20"
+        iyy="3.52840406269745E-07"
+        iyz="-9.79707830955033E-20"
+        izz="4.38264252292511E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/driven_gear.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/driven_gear.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="driven_gear"
+    type="continuous">
+    <origin
+      xyz="-0.023005 -0.037784 0.0145"
+      rpy="0 0 -2.5055" />
+    <parent
+      link="link6" />
+    <child
+      link="driven_gear" />
+    <axis
+      xyz="0 0 1" />
+    <mimic
+      joint="driver_gear"
+      multiplier="1"
+      offset="0" />
+  </joint>
+  <link
+    name="hand2">
+    <inertial>
+      <origin
+        xyz="-0.0259511214514445 0.00395106521665621 0.00249999999958223"
+        rpy="0 0 0" />
+      <mass
+        value="0.00304957364089639" />
+      <inertia
+        ixx="7.64979191056358E-08"
+        ixy="1.79084335339845E-07"
+        ixz="-3.10177561252736E-18"
+        iyy="8.51913197581414E-07"
+        iyz="6.21188518760475E-19"
+        izz="9.15704559849981E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/hand2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/hand2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hand2"
+    type="fixed">
+    <origin
+      xyz="0.0305 0 -0.005"
+      rpy="0 0 -1.8604" />
+    <parent
+      link="driven_gear" />
+    <child
+      link="hand2" />
+    <axis
+      xyz="0 0 0" />
+    <mimic
+      joint="driver_gear"
+      multiplier="-1"
+      offset="0" />
+  </joint>
+  <link
+    name="linkfollower1">
+    <inertial>
+      <origin
+        xyz="0.0155000000006685 6.03905814244854E-13 0.001999999999485"
+        rpy="0 0 0" />
+      <mass
+        value="0.000798763302631051" />
+      <inertia
+        ixx="3.63251111777041E-09"
+        ixy="-4.45434691908274E-20"
+        ixz="4.33237080909455E-19"
+        iyy="1.02921795976217E-07"
+        iyz="-8.90184925510913E-22"
+        izz="1.04424271620304E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/linkfollower1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/linkfollower1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="linkfollower1"
+    type="continuous">
+    <origin
+      xyz="-0.005 -0.057781 0.0055"
+      rpy="0 0 -0.71101" />
+    <parent
+      link="link6" />
+    <child
+      link="linkfollower1" />
+    <axis
+      xyz="0 0 1" />
+    <mimic
+      joint="driver_gear"
+      multiplier="1"
+      offset="0" />
+  </joint>
+  <link
+    name="linkfollower2">
+    <inertial>
+      <origin
+        xyz="0.0154999999992789 6.73183730981464E-13 0.00199999999958764"
+        rpy="0 0 0" />
+      <mass
+        value="0.000798763302631051" />
+      <inertia
+        ixx="3.63251111777043E-09"
+        ixy="-8.83783237701536E-19"
+        ixz="-5.12104080867266E-20"
+        iyy="1.02921795976216E-07"
+        iyz="6.47190678365694E-21"
+        izz="1.04424271620304E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/linkfollower2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Robotic_URDF/meshes/linkfollower2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="linkfollower2"
+    type="revolute">
+    <origin
+      xyz="-0.015 -0.057781 0.0055"
+      rpy="0 0 -2.5364" />
+    <parent
+      link="link6" />
+    <child
+      link="linkfollower2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+    <mimic
+      joint="driver_gear"
+      multiplier="-1"
+      offset="0" />
+  </joint>
+</robot>
