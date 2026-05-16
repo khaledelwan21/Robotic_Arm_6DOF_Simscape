@@ -1,7 +1,6 @@
 
 clear all 
 load('backup_workspace.mat') ;
-
 ang1 = rad2deg(out.shoulder.signals.values);
 ang2 = rad2deg(out.elbow.signals.values);
 ang3 = rad2deg(out.wrist.signals.values);
@@ -24,5 +23,6 @@ for i = 1:step:length(ang1)
     writePosition(s5,(ang5(i) + 90) / 180);
    
 end
+run("trajPlot.m")
 
 disp('DONE')

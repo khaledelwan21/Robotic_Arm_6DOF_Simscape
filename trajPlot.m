@@ -6,7 +6,7 @@ grid on;
 hold on;
 
 xlabel('x'); ylabel('y'); zlabel('z');
-title('Colored Smooth 3D Animation');
+title('3D Animation');
 
 axis equal
 view(3)
@@ -17,7 +17,7 @@ trail = animatedline('LineWidth', 2);
 
 cmap = jet(n); 
 
-for i = 1:n
+for i = 1:5:n
     
 
     set(h, 'XData', data(i,1), ...
